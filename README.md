@@ -1,6 +1,6 @@
 Netflix UI Clone
 
-A frontend recreation of Netflix's user interface, built using HTML5 and CSS3. This project was developed to practise responsive web design, webpage structuring and modern CSS layouts.
+A frontend recreation of Netflix's user interface, built using HTML5,CSS3 and JavaScript. This project was developed to practice responsive web design, webpage structuring and modern CSS layouts.
 
 Preview
 <img width="1920" height="1080" alt="Screenshot (193)" src="https://github.com/user-attachments/assets/be0074ba-1550-4d12-aeba-bcd5971a9708" />
@@ -17,11 +17,13 @@ Features
 - Movie and TV show content cards.
 - Responsive browsing layout.
 - Login interface.
+- Custom navigation buttons.
 
 Technologies Used
 
 - HTML5
 - CSS3
+- JavaScript
 
 Project Structure
 
